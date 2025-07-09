@@ -5,12 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="36bf0d9c-646d-45e6-90cf-d6da6691d045" name="Changes" comment="First Commit">
-      <change afterPath="$PROJECT_DIR$/.idea/FundamentalDataCollector.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/fundamental_data_collector_main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/commodity_collector.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/forex_collector.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/index_collector.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fundamental_data_collector_main.py" beforeDir="false" afterPath="$PROJECT_DIR$/fundamental_data_collector_main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,6 +26,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "chiki2"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/chiki2/FundamentalDataCollector.git",
+    "accountId": "cb2a605d-cfd3-47a0-b360-c012a51b0c0f"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1
 }</component>
@@ -87,8 +98,17 @@
       <option name="presentableId" value="Default" />
       <updated>1752028831400</updated>
       <workItem from="1752028832975" duration="1052000" />
-      <workItem from="1752029911930" duration="6028000" />
+      <workItem from="1752029911930" duration="6803000" />
     </task>
+    <task id="LOCAL-00001" summary="First Commit">
+      <option name="closed" value="true" />
+      <created>1752037907488</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1752037907490</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
